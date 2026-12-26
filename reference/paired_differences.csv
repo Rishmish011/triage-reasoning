@@ -1,0 +1,22 @@
+eval,method,minus,metric,mean,lo,hi,n_lower,n_higher,n
+ID test,TRIAGE (consistency stop + success abstain),full budget,tokens,-374.29530537923176,-462.6479156494141,-198.7500106811524,60,0,60
+ID test,TRIAGE (consistency stop + success abstain),full budget,correct,-0.04027778009573619,-0.0833333432674408,0.0,55,0,60
+ID test,TRIAGE (consistency stop + success abstain),full budget,wrong,-0.23159722338120142,-0.34375,0.036718758940696705,48,9,60
+ID test,TRIAGE (consistency stop + success abstain),confidence (DEER-like),tokens,-132.9078125,-230.0911506652832,43.98752136230469,51,9,60
+ID test,TRIAGE (consistency stop + success abstain),confidence (DEER-like),correct,-0.0064236079653104145,-0.05755208805203438,0.04713541716337202,29,21,60
+ID test,TRIAGE (consistency stop + success abstain),confidence (DEER-like),wrong,-0.2654513875643412,-0.380468736961484,-0.004947911947965637,58,1,60
+ID test,TRIAGE (consistency stop + success abstain),consistency probe (ThoughtCal-like),tokens,-141.65364685058594,-220.17318725585938,46.35834503173828,48,7,60
+ID test,TRIAGE (consistency stop + success abstain),consistency probe (ThoughtCal-like),correct,-0.021006942788759867,-0.06796873062849045,0.015885415673255906,41,3,60
+ID test,TRIAGE (consistency stop + success abstain),consistency probe (ThoughtCal-like),wrong,-0.25086805621782937,-0.3541666755452752,0.0,51,0,60
+ID test,TRIAGE (consistency stop + success abstain),Conformal-Thinking-like (dual threshold),tokens,-142.42951253255208,-234.55701141357423,33.54533386230469,54,6,60
+ID test,TRIAGE (consistency stop + success abstain),Conformal-Thinking-like (dual threshold),correct,-0.00972222089767456,-0.05755208805203438,0.03671872913837432,31,18,60
+ID test,TRIAGE (consistency stop + success abstain),Conformal-Thinking-like (dual threshold),wrong,-0.26215277711550394,-0.3854166755452752,0.0,57,1,60
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),tokens,-40.08523864746094,-119.25649490356446,24.815889739990233,52,8,60
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),correct,0.0182291641831398,-0.026302072405815124,0.06250001564621925,10,40,60
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),wrong,-0.00850694477558136,-0.06250000149011611,0.0416666716337204,34,18,60
+shift (MATH),TRIAGE + gate (+extended budget),full budget,tokens,360.6371541341146,294.2273651123047,386.9333526611328,0,60,60
+shift (MATH),TRIAGE + gate (+extended budget),full budget,correct,0.057638874650001524,0.025781241059303284,0.0729166567325592,0,60,60
+shift (MATH),TRIAGE + gate (+extended budget),full budget,wrong,-0.06597224424282709,-0.0833333432674408,-0.052083343267440796,60,0,60
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),tokens,759.9574645996094,525.2265014648438,995.9180046081543,0,60,60
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),correct,0.20138888383905093,0.06249997019767761,0.3700520660728216,0,60,60
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),wrong,0.13072916356225808,-0.11510417759418487,0.3333333287388086,12,47,60

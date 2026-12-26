@@ -1,0 +1,12 @@
+number,value
+familiar: tokens if each trace stopped once its answer is final,393
+familiar: tokens if it also gave up at once where full reasoning fails,224
+"familiar: tokens added if flagged questions got 1536 tokens, at most",16
+familiar: the same in the worst split,59
+MATH: tokens if each trace stopped once its answer is final,435
+MATH: tokens if it also gave up at once where full reasoning fails,255
+MATH: right at 1024 tokens,47
+MATH: right at 1536 tokens,54
+"MATH: wrong at 1024 tokens, right at 1536",9
+"MATH: right at 1024 tokens, wrong at 1536",2
+MATH: sign test p of the last two,0.065

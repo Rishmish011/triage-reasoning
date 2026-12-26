@@ -1,0 +1,60 @@
+eval,method,minus,metric,mean,lo,hi,n_lower,n_higher,questions
+ID test,TRIAGE + gate (+extended budget),full budget,tokens,-357.93107638888887,-375.63141643968277,-339.89753035571823,60,0,384
+ID test,TRIAGE + gate (+extended budget),full budget,correct,-0.03715277777777778,-0.05097287093329588,-0.024406402606030247,55,0,384
+ID test,TRIAGE + gate (+extended budget),full budget,wrong,-0.21631944444444443,-0.2375531116280227,-0.1953909413619209,48,9,384
+ID test,TRIAGE + gate (+extended budget),confidence (DEER-like),tokens,-116.54357638888888,-132.78098718925696,-100.18723559664471,51,9,384
+ID test,TRIAGE + gate (+extended budget),confidence (DEER-like),correct,-0.003298611111111112,-0.016079246506131146,0.010020330402886841,27,25,384
+ID test,TRIAGE + gate (+extended budget),confidence (DEER-like),wrong,-0.2501736111111111,-0.27049109733281274,-0.23044175915433684,58,1,384
+ID test,TRIAGE + gate (+extended budget),consistency probe (ThoughtCal-like),tokens,-125.28940972222222,-138.82091349164705,-112.11572982549465,48,12,384
+ID test,TRIAGE + gate (+extended budget),consistency probe (ThoughtCal-like),correct,-0.017881944444444443,-0.02510016497761018,-0.011350602653587106,37,3,384
+ID test,TRIAGE + gate (+extended budget),consistency probe (ThoughtCal-like),wrong,-0.23559027777777777,-0.2524288487904469,-0.22008091191053586,51,0,384
+ID test,TRIAGE (consistency stop + success abstain),ablation: confidence stop + success abstain,tokens,14.84375,6.915200926154462,22.522673997292884,17,43,384
+ID test,TRIAGE (consistency stop + success abstain),ablation: confidence stop + success abstain,correct,0.005902777777777778,-0.0021282382780690614,0.015017472571843247,13,32,384
+ID test,TRIAGE (consistency stop + success abstain),ablation: confidence stop + success abstain,wrong,-0.002604166666666667,-0.011856215916343704,0.005861574309850742,27,21,384
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),tokens,-40.08524305555556,-50.590281314869294,-29.869885978516194,52,8,384
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),correct,0.018229166666666668,0.008784954667650625,0.028055833540270286,10,40,384
+ID test,TRIAGE (consistency stop + success abstain),TRIAGE-g (correctness stop + success abstain),wrong,-0.008506944444444445,-0.01866174450966213,0.001498361719691034,34,18,384
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),full budget,tokens,-253.85119047619048,-272.94329881068575,-234.6785870820519,60,0,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),full budget,correct,-0.03180272108843538,-0.04642857142857143,-0.019472789115646264,59,0,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),full budget,wrong,-0.10824829931972789,-0.12369312084636438,-0.0913573166606042,30,29,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),confidence (DEER-like),tokens,-27.38469387755103,-43.07470107213159,-11.031492893741497,30,30,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),confidence (DEER-like),correct,-0.00374149659863946,-0.015646258503401365,0.00935374149659863,35,21,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),confidence (DEER-like),wrong,-0.13630952380952382,-0.15159393563883253,-0.12178581583447881,44,14,243
+shift (MATH),TRIAGE + gate (+extended budget),full budget,tokens,360.63715277777777,312.4619748263889,405.6678949652777,0,60,96
+shift (MATH),TRIAGE + gate (+extended budget),full budget,correct,0.05763888888888889,-0.003993055555555554,0.12239583333333333,0,60,96
+shift (MATH),TRIAGE + gate (+extended budget),full budget,wrong,-0.06597222222222222,-0.13177083333333334,-0.0038194444444444443,60,0,96
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),tokens,759.9574652777778,704.8072135416667,814.0334548611111,0,60,96
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),correct,0.2013888888888889,0.13905815972222224,0.26719184027777776,0,60,96
+shift (MATH),TRIAGE + gate (+extended budget),TRIAGE (consistency stop + success abstain),wrong,0.13072916666666667,0.04930121527777778,0.21302083333333333,12,47,96
+near shift (harder GSM8K),static budget,,disagree,0.06683673469387755,0.04203787360215074,0.09516727434701293,,,243
+near shift (harder GSM8K),static budget,,prem,0.0,0.0,0.0,,,243
+near shift (harder GSM8K),answer stability (Dynasor-like),,disagree,0.08409863945578232,0.05177917776462791,0.11942121410811513,,,243
+near shift (harder GSM8K),answer stability (Dynasor-like),,prem,0.0,0.0,0.0,,,243
+near shift (harder GSM8K),confidence (DEER-like),,disagree,0.039540816326530615,0.019638405718540766,0.06317352444943282,,,243
+near shift (harder GSM8K),confidence (DEER-like),,prem,0.0,0.0,0.0,,,243
+near shift (harder GSM8K),consistency probe (ThoughtCal-like),,disagree,0.05459183673469388,0.03750091227230268,0.07396859139310498,,,243
+near shift (harder GSM8K),consistency probe (ThoughtCal-like),,prem,0.0,0.0,0.0,,,243
+near shift (harder GSM8K),gain forecaster (Re-FORC-like),,disagree,0.042261904761904764,0.034456454017229424,0.05053602702339492,,,243
+near shift (harder GSM8K),gain forecaster (Re-FORC-like),,prem,0.0,0.0,0.0,,,243
+near shift (harder GSM8K),ablation: confidence stop + success abstain,,disagree,0.026955782312925173,0.011142754577358504,0.04642860149406434,,,243
+near shift (harder GSM8K),ablation: confidence stop + success abstain,,prem,0.009268707482993197,0.005272108843537415,0.014200680272108844,,,243
+near shift (harder GSM8K),TRIAGE (consistency stop + success abstain),,disagree,0.036139455782312924,0.023564997176289976,0.05041600361932228,,,243
+near shift (harder GSM8K),TRIAGE (consistency stop + success abstain),,prem,0.009948979591836734,0.005782312925170068,0.01488095238095238,,,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),,disagree,0.03358843537414966,0.021703276115973513,0.04763987089530403,,,243
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),,prem,0.006547619047619048,0.004081632653061225,0.009440901360544186,,,243
+shift (MATH),static budget,,disagree,0.10607638888888889,0.04982638888888889,0.1640625,,,96
+shift (MATH),static budget,,prem,0.0,0.0,0.0,,,96
+shift (MATH),answer stability (Dynasor-like),,disagree,0.17378472222222222,0.10642361111111111,0.24947916666666667,,,96
+shift (MATH),answer stability (Dynasor-like),,prem,0.0,0.0,0.0,,,96
+shift (MATH),confidence (DEER-like),,disagree,0.024826388888888887,0.006076388888888889,0.049479166666666664,,,96
+shift (MATH),confidence (DEER-like),,prem,0.0,0.0,0.0,,,96
+shift (MATH),consistency probe (ThoughtCal-like),,disagree,0.04670138888888889,0.027083333333333334,0.07100694444444444,,,96
+shift (MATH),consistency probe (ThoughtCal-like),,prem,0.0,0.0,0.0,,,96
+shift (MATH),gain forecaster (Re-FORC-like),,disagree,0.042708333333333334,0.027604166666666666,0.06024305555555556,,,96
+shift (MATH),gain forecaster (Re-FORC-like),,prem,0.0,0.0,0.0,,,96
+shift (MATH),ablation: confidence stop + success abstain,,disagree,0.009548611111111112,0.0022526041666666705,0.01892361111111111,,,96
+shift (MATH),ablation: confidence stop + success abstain,,prem,0.12569444444444444,0.08610677083333333,0.1684027777777778,,,96
+shift (MATH),TRIAGE (consistency stop + success abstain),,disagree,0.036458333333333336,0.020833333333333332,0.05538628472222216,,,96
+shift (MATH),TRIAGE (consistency stop + success abstain),,prem,0.11840277777777777,0.08125,0.15851128472222215,,,96
+shift (MATH),TRIAGE + gate (+extended budget),,disagree,0.0036458333333333334,0.0005208333333333333,0.00798611111111111,,,96
+shift (MATH),TRIAGE + gate (+extended budget),,prem,0.0045138888888888885,0.0006944444444444445,0.009375,,,96

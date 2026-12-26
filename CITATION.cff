@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below. The paper reference will be added once the preprint is out."
+title: "TRIAGE: answer, abstain, or think longer (code and data)"
+type: software
+authors:
+  - family-names: Mishra
+    given-names: Rishabh
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/Rishmish011/triage-reasoning"
+keywords:
+  - reasoning models
+  - early stopping
+  - abstention
+  - conformal risk control
+  - distribution shift

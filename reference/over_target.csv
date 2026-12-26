@@ -1,0 +1,45 @@
+eval,method,over,significantly_over
+ID test,full budget,0.0,0.0
+ID test,static budget,0.0,0.0
+ID test,confidence (DEER-like),0.016666666666666666,0.0
+ID test,answer stability (Dynasor-like),0.06666666666666667,0.0
+ID test,correctness probe (LYNX-like),0.1,0.0
+ID test,consistency probe (ThoughtCal-like),0.08333333333333333,0.0
+ID test,regret probe,0.05,0.0
+ID test,gain forecaster (Re-FORC-like),0.016666666666666666,0.0
+ID test,TRIAGE (consistency stop + success abstain),0.016666666666666666,0.0
+ID test,TRIAGE + gate (+extended budget),0.0,0.0
+ID test,TRIAGE-g (correctness stop + success abstain),0.05,0.0
+ID test,ablation: consistency stop + correctness abstain,0.05,0.0
+ID test,Conformal-Thinking-like (dual threshold),0.0,0.0
+ID test,ablation: confidence stop + success abstain,0.0,0.0
+ID test,ablation: consistency stop + confidence abstain,0.05,0.0
+shift (MATH),full budget,0.0,0.0
+shift (MATH),static budget,0.9166666666666666,0.0
+shift (MATH),confidence (DEER-like),0.0,0.0
+shift (MATH),answer stability (Dynasor-like),1.0,0.65
+shift (MATH),correctness probe (LYNX-like),0.0,0.0
+shift (MATH),consistency probe (ThoughtCal-like),0.11666666666666667,0.016666666666666666
+shift (MATH),regret probe,0.0,0.0
+shift (MATH),gain forecaster (Re-FORC-like),0.11666666666666667,0.03333333333333333
+shift (MATH),TRIAGE (consistency stop + success abstain),0.6333333333333333,0.31666666666666665
+shift (MATH),TRIAGE + gate (+extended budget),0.0,0.0
+shift (MATH),TRIAGE-g (correctness stop + success abstain),0.5666666666666667,0.4
+shift (MATH),ablation: consistency stop + correctness abstain,0.08333333333333333,0.0
+shift (MATH),Conformal-Thinking-like (dual threshold),0.05,0.0
+shift (MATH),ablation: confidence stop + success abstain,0.5666666666666667,0.36666666666666664
+shift (MATH),ablation: consistency stop + confidence abstain,0.1,0.0
+near shift (harder GSM8K),full budget,0.0,0.0
+near shift (harder GSM8K),static budget,0.2,0.08333333333333333
+near shift (harder GSM8K),confidence (DEER-like),0.05,0.016666666666666666
+near shift (harder GSM8K),answer stability (Dynasor-like),0.25,0.06666666666666667
+near shift (harder GSM8K),correctness probe (LYNX-like),0.1,0.0
+near shift (harder GSM8K),consistency probe (ThoughtCal-like),0.1,0.0
+near shift (harder GSM8K),regret probe,0.05,0.0
+near shift (harder GSM8K),gain forecaster (Re-FORC-like),0.0,0.0
+near shift (harder GSM8K),TRIAGE (consistency stop + success abstain),0.0,0.0
+near shift (harder GSM8K),TRIAGE + gate (+extended budget),0.0,0.0
+near shift (harder GSM8K),TRIAGE-g (correctness stop + success abstain),0.03333333333333333,0.0
+near shift (harder GSM8K),ablation: consistency stop + correctness abstain,0.016666666666666666,0.0
+near shift (harder GSM8K),Conformal-Thinking-like (dual threshold),0.03333333333333333,0.0
+near shift (harder GSM8K),ablation: confidence stop + success abstain,0.016666666666666666,0.0

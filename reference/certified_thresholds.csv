@@ -1,0 +1,721 @@
+split,method,lam_s,lam_a
+0,full budget,inf,-1.0
+0,static budget,0.9375,-1.0
+0,confidence (DEER-like),0.9979709697795647,-1.0
+0,answer stability (Dynasor-like),8.0,-1.0
+0,correctness probe (LYNX-like),0.7274012519763059,-1.0
+0,consistency probe (ThoughtCal-like),0.9524168677819081,-1.0
+0,regret probe,0.9999040212386694,-1.0
+0,gain forecaster (Re-FORC-like),0.00032317674888942177,-1.0
+0,TRIAGE (consistency stop + success abstain),0.9524168677819081,-1.0
+0,TRIAGE-g (correctness stop + success abstain),0.7274012519763059,-1.0
+0,ablation: consistency stop + correctness abstain,0.9524168677819081,-1.0
+0,Conformal-Thinking-like (dual threshold),0.9979709697795647,-1.0
+1,full budget,inf,-1.0
+1,static budget,0.9375,-1.0
+1,confidence (DEER-like),0.9927589874578985,-1.0
+1,answer stability (Dynasor-like),8.0,-1.0
+1,correctness probe (LYNX-like),0.7136920873935406,-1.0
+1,consistency probe (ThoughtCal-like),0.8580144047737122,-1.0
+1,regret probe,0.9996943611365098,-1.0
+1,gain forecaster (Re-FORC-like),-1.3782998674007385e-05,-1.0
+1,TRIAGE (consistency stop + success abstain),0.8580144047737122,0.1
+1,TRIAGE-g (correctness stop + success abstain),0.7771389713654151,0.1
+1,ablation: consistency stop + correctness abstain,0.8580144047737122,-1.0
+1,Conformal-Thinking-like (dual threshold),0.9927589874578985,-1.0
+2,full budget,inf,-1.0
+2,static budget,0.9375,-1.0
+2,confidence (DEER-like),0.9989593765584631,-1.0
+2,answer stability (Dynasor-like),8.0,-1.0
+2,correctness probe (LYNX-like),0.8443106000240033,-1.0
+2,consistency probe (ThoughtCal-like),0.9317066440215478,-1.0
+2,regret probe,0.9999802571076614,-1.0
+2,gain forecaster (Re-FORC-like),-6.668679606473997e-06,-1.0
+2,TRIAGE (consistency stop + success abstain),0.8793120659314668,0.05
+2,TRIAGE-g (correctness stop + success abstain),0.8859914311995873,0.05
+2,ablation: consistency stop + correctness abstain,0.9473753525660588,-1.0
+2,Conformal-Thinking-like (dual threshold),0.9989593765584631,-1.0
+3,full budget,inf,-1.0
+3,static budget,0.9375,-1.0
+3,confidence (DEER-like),0.9886218664817809,-1.0
+3,answer stability (Dynasor-like),9.0,-1.0
+3,correctness probe (LYNX-like),0.7329996136518624,-1.0
+3,consistency probe (ThoughtCal-like),0.9545072133724506,-1.0
+3,regret probe,0.9996255131868216,-1.0
+3,gain forecaster (Re-FORC-like),-2.4487590846360842e-05,-1.0
+3,TRIAGE (consistency stop + success abstain),0.9545072133724506,0.1
+3,TRIAGE-g (correctness stop + success abstain),0.8755267858505248,0.1
+3,ablation: consistency stop + correctness abstain,0.9545072133724506,-1.0
+3,Conformal-Thinking-like (dual threshold),0.9947931938102659,-1.0
+4,full budget,inf,-1.0
+4,static budget,0.875,-1.0
+4,confidence (DEER-like),0.9935141645029794,-1.0
+4,answer stability (Dynasor-like),7.0,-1.0
+4,correctness probe (LYNX-like),0.7110673051614026,-1.0
+4,consistency probe (ThoughtCal-like),0.8419657349586487,-1.0
+4,regret probe,0.999986972564306,-1.0
+4,gain forecaster (Re-FORC-like),-0.00016576027011092848,-1.0
+4,TRIAGE (consistency stop + success abstain),0.8419657349586487,0.05
+4,TRIAGE-g (correctness stop + success abstain),0.7783292073469895,0.05
+4,ablation: consistency stop + correctness abstain,0.8419657349586487,-1.0
+4,Conformal-Thinking-like (dual threshold),0.9968549673970111,0.5
+5,full budget,inf,-1.0
+5,static budget,0.9375,-1.0
+5,confidence (DEER-like),0.9959426150666391,-1.0
+5,answer stability (Dynasor-like),7.0,-1.0
+5,correctness probe (LYNX-like),0.6937843423623304,-1.0
+5,consistency probe (ThoughtCal-like),0.9016694839184101,-1.0
+5,regret probe,0.9998864669066209,-1.0
+5,gain forecaster (Re-FORC-like),-1.8758502485583557e-06,-1.0
+5,TRIAGE (consistency stop + success abstain),0.8545026656908866,0.1
+5,TRIAGE-g (correctness stop + success abstain),0.7564449661817305,0.1
+5,ablation: consistency stop + correctness abstain,0.9433105649092258,-1.0
+5,Conformal-Thinking-like (dual threshold),0.997961745081659,-1.0
+6,full budget,inf,-1.0
+6,static budget,0.9375,-1.0
+6,confidence (DEER-like),0.9971429037883209,-1.0
+6,answer stability (Dynasor-like),9.0,-1.0
+6,correctness probe (LYNX-like),0.7930858929951984,-1.0
+6,consistency probe (ThoughtCal-like),0.9458736471640758,-1.0
+6,regret probe,0.9997793206801782,-1.0
+6,gain forecaster (Re-FORC-like),2.2921782846631568e-05,-1.0
+6,TRIAGE (consistency stop + success abstain),0.9458736471640758,0.05
+6,TRIAGE-g (correctness stop + success abstain),0.8707485917286996,0.05
+6,ablation: consistency stop + correctness abstain,0.9458736471640758,-1.0
+6,Conformal-Thinking-like (dual threshold),0.9971429037883209,-1.0
+7,full budget,inf,-1.0
+7,static budget,0.9375,-1.0
+7,confidence (DEER-like),0.9961771777725403,-1.0
+7,answer stability (Dynasor-like),8.0,-1.0
+7,correctness probe (LYNX-like),0.7480031847953796,-1.0
+7,consistency probe (ThoughtCal-like),0.9452101634098933,-1.0
+7,regret probe,0.9998650000645564,-1.0
+7,gain forecaster (Re-FORC-like),-6.137431997698378e-05,-1.0
+7,TRIAGE (consistency stop + success abstain),0.9040977954864502,0.05
+7,TRIAGE-g (correctness stop + success abstain),0.9027442060984097,0.05
+7,ablation: consistency stop + correctness abstain,0.9452101634098933,-1.0
+7,Conformal-Thinking-like (dual threshold),0.9984298141448614,-1.0
+8,full budget,inf,-1.0
+8,static budget,0.9375,-1.0
+8,confidence (DEER-like),0.9967443574059618,-1.0
+8,answer stability (Dynasor-like),7.0,-1.0
+8,correctness probe (LYNX-like),0.7125058219983027,-1.0
+8,consistency probe (ThoughtCal-like),0.8652807474136351,-1.0
+8,regret probe,0.9999986290931702,-1.0
+8,gain forecaster (Re-FORC-like),0.0002262256084344318,-1.0
+8,TRIAGE (consistency stop + success abstain),0.8289551612658378,0.1
+8,TRIAGE-g (correctness stop + success abstain),0.7125058219983027,0.1
+8,ablation: consistency stop + correctness abstain,0.8652807474136351,-1.0
+8,Conformal-Thinking-like (dual threshold),0.9967443574059618,-1.0
+9,full budget,inf,-1.0
+9,static budget,0.9375,-1.0
+9,confidence (DEER-like),0.9953085080845373,-1.0
+9,answer stability (Dynasor-like),9.0,-1.0
+9,correctness probe (LYNX-like),0.8829025167685288,-1.0
+9,consistency probe (ThoughtCal-like),0.9213071664174397,-1.0
+9,regret probe,0.9999880546178573,-1.0
+9,gain forecaster (Re-FORC-like),-0.00016790495674985572,-1.0
+9,TRIAGE (consistency stop + success abstain),0.9375413518685561,0.1
+9,TRIAGE-g (correctness stop + success abstain),0.8829025167685288,0.1
+9,ablation: consistency stop + correctness abstain,0.9375413518685561,-1.0
+9,Conformal-Thinking-like (dual threshold),0.9981744766375669,0.35
+10,full budget,inf,-1.0
+10,static budget,0.9375,-1.0
+10,confidence (DEER-like),0.9862411647725173,-1.0
+10,answer stability (Dynasor-like),8.0,-1.0
+10,correctness probe (LYNX-like),0.7431304714618584,-1.0
+10,consistency probe (ThoughtCal-like),0.9337506294250488,-1.0
+10,regret probe,0.9996144328361902,-1.0
+10,gain forecaster (Re-FORC-like),-1.7277470480901563e-05,-1.0
+10,TRIAGE (consistency stop + success abstain),0.9337506294250488,0.05
+10,TRIAGE-g (correctness stop + success abstain),0.7431304714618584,0.05
+10,ablation: consistency stop + correctness abstain,0.9337506294250488,-1.0
+10,Conformal-Thinking-like (dual threshold),0.9935861681904832,-1.0
+11,full budget,inf,-1.0
+11,static budget,0.9375,-1.0
+11,confidence (DEER-like),0.9928567463246614,-1.0
+11,answer stability (Dynasor-like),8.0,-1.0
+11,correctness probe (LYNX-like),0.7019616136184105,-1.0
+11,consistency probe (ThoughtCal-like),0.8822580774625142,-1.0
+11,regret probe,0.9997997375635,-1.0
+11,gain forecaster (Re-FORC-like),-2.162361022037182e-05,-1.0
+11,TRIAGE (consistency stop + success abstain),0.8822580774625142,0.1
+11,TRIAGE-g (correctness stop + success abstain),0.7826010370865842,0.1
+11,ablation: consistency stop + correctness abstain,0.8822580774625142,-1.0
+11,Conformal-Thinking-like (dual threshold),0.9928567463246614,-1.0
+12,full budget,inf,-1.0
+12,static budget,0.9375,-1.0
+12,confidence (DEER-like),0.9988161934965806,-1.0
+12,answer stability (Dynasor-like),8.0,-1.0
+12,correctness probe (LYNX-like),0.7640522718429565,-1.0
+12,consistency probe (ThoughtCal-like),0.8866057625183692,-1.0
+12,regret probe,0.9999898916635758,-1.0
+12,gain forecaster (Re-FORC-like),-1.603579821909501e-06,-1.0
+12,TRIAGE (consistency stop + success abstain),0.9166322335218772,0.05
+12,TRIAGE-g (correctness stop + success abstain),0.8848945666582158,0.05
+12,ablation: consistency stop + correctness abstain,0.9166322335218772,-1.0
+12,Conformal-Thinking-like (dual threshold),0.9988161934965806,-1.0
+13,full budget,inf,-1.0
+13,static budget,0.9375,-1.0
+13,confidence (DEER-like),0.9938609463854459,-1.0
+13,answer stability (Dynasor-like),8.0,-1.0
+13,correctness probe (LYNX-like),0.6534648400086622,-1.0
+13,consistency probe (ThoughtCal-like),0.9265186618535947,-1.0
+13,regret probe,0.9999900139295138,-1.0
+13,gain forecaster (Re-FORC-like),2.1432329678926026e-05,-1.0
+13,TRIAGE (consistency stop + success abstain),0.9448071748782427,-1.0
+13,TRIAGE-g (correctness stop + success abstain),0.7497281661400426,-1.0
+13,ablation: consistency stop + correctness abstain,0.9448071748782427,-1.0
+13,Conformal-Thinking-like (dual threshold),0.9973636847323033,-1.0
+14,full budget,inf,-1.0
+14,static budget,0.9375,-1.0
+14,confidence (DEER-like),0.9967041752261657,-1.0
+14,answer stability (Dynasor-like),10.0,-1.0
+14,correctness probe (LYNX-like),0.8805777980731083,-1.0
+14,consistency probe (ThoughtCal-like),0.8982349832852681,-1.0
+14,regret probe,1.0,-1.0
+14,gain forecaster (Re-FORC-like),-2.3141524882073797e-05,-1.0
+14,TRIAGE (consistency stop + success abstain),0.8982349832852681,-1.0
+14,TRIAGE-g (correctness stop + success abstain),0.9086583944467398,-1.0
+14,ablation: consistency stop + correctness abstain,0.8982349832852681,-1.0
+14,Conformal-Thinking-like (dual threshold),0.998482498838911,-1.0
+15,full budget,inf,-1.0
+15,static budget,0.9375,-1.0
+15,confidence (DEER-like),0.998876451464118,-1.0
+15,answer stability (Dynasor-like),7.0,-1.0
+15,correctness probe (LYNX-like),0.6702478757271395,-1.0
+15,consistency probe (ThoughtCal-like),0.9475315534151517,-1.0
+15,regret probe,0.9999387035003076,-1.0
+15,gain forecaster (Re-FORC-like),-9.240919630079055e-05,-1.0
+15,TRIAGE (consistency stop + success abstain),0.9107313522925744,0.1
+15,TRIAGE-g (correctness stop + success abstain),0.6702478757271395,0.1
+15,ablation: consistency stop + correctness abstain,0.959223279586205,-1.0
+15,Conformal-Thinking-like (dual threshold),0.998876451464118,-1.0
+16,full budget,inf,-1.0
+16,static budget,0.9375,-1.0
+16,confidence (DEER-like),0.9930023246769418,-1.0
+16,answer stability (Dynasor-like),8.0,-1.0
+16,correctness probe (LYNX-like),0.5650142431259155,-1.0
+16,consistency probe (ThoughtCal-like),0.8188894987106322,-1.0
+16,regret probe,0.9992035627365112,-1.0
+16,gain forecaster (Re-FORC-like),-8.80065090314027e-06,-1.0
+16,TRIAGE (consistency stop + success abstain),0.8865906000137329,-1.0
+16,TRIAGE-g (correctness stop + success abstain),0.7811200618743896,-1.0
+16,ablation: consistency stop + correctness abstain,0.8865906000137329,-1.0
+16,Conformal-Thinking-like (dual threshold),0.9973618426045047,-1.0
+17,full budget,inf,-1.0
+17,static budget,0.9375,-1.0
+17,confidence (DEER-like),0.995944808292468,-1.0
+17,answer stability (Dynasor-like),9.0,-1.0
+17,correctness probe (LYNX-like),0.7036117544540991,-1.0
+17,consistency probe (ThoughtCal-like),0.899874563400562,-1.0
+17,regret probe,0.999545537508451,-1.0
+17,gain forecaster (Re-FORC-like),-0.0001240899929633507,-1.0
+17,TRIAGE (consistency stop + success abstain),0.899874563400562,0.05
+17,TRIAGE-g (correctness stop + success abstain),0.7666872189595147,0.05
+17,ablation: consistency stop + correctness abstain,0.9189487007948068,-1.0
+17,Conformal-Thinking-like (dual threshold),0.995944808292468,-1.0
+18,full budget,inf,-1.0
+18,static budget,0.9375,-1.0
+18,confidence (DEER-like),0.990612722607874,-1.0
+18,answer stability (Dynasor-like),8.0,-1.0
+18,correctness probe (LYNX-like),0.7942984562653762,-1.0
+18,consistency probe (ThoughtCal-like),0.9302824093745306,-1.0
+18,regret probe,0.9999311153705304,-1.0
+18,gain forecaster (Re-FORC-like),0.003529902475957687,-1.0
+18,TRIAGE (consistency stop + success abstain),0.9302824093745306,-1.0
+18,TRIAGE-g (correctness stop + success abstain),0.854645719894996,-1.0
+18,ablation: consistency stop + correctness abstain,0.9302824093745306,-1.0
+18,Conformal-Thinking-like (dual threshold),0.9985930996711642,-1.0
+19,full budget,inf,-1.0
+19,static budget,0.9375,-1.0
+19,confidence (DEER-like),0.9978954520421668,-1.0
+19,answer stability (Dynasor-like),8.0,-1.0
+19,correctness probe (LYNX-like),0.6784001390139264,-1.0
+19,consistency probe (ThoughtCal-like),0.8871423403422037,-1.0
+19,regret probe,0.9998429784407983,-1.0
+19,gain forecaster (Re-FORC-like),-7.035714374162641e-05,-1.0
+19,TRIAGE (consistency stop + success abstain),0.8871423403422037,0.1
+19,TRIAGE-g (correctness stop + success abstain),0.8120717467405857,0.1
+19,ablation: consistency stop + correctness abstain,0.9388129206804129,-1.0
+19,Conformal-Thinking-like (dual threshold),0.9978954520421668,0.35
+20,full budget,inf,-1.0
+20,static budget,0.9375,-1.0
+20,confidence (DEER-like),0.9988908492797752,-1.0
+20,answer stability (Dynasor-like),9.0,-1.0
+20,correctness probe (LYNX-like),0.849071449194199,-1.0
+20,consistency probe (ThoughtCal-like),0.9664899920805906,-1.0
+20,regret probe,0.9995578833115406,-1.0
+20,gain forecaster (Re-FORC-like),-9.526004895376839e-05,-1.0
+20,TRIAGE (consistency stop + success abstain),0.9664899920805906,0.05
+20,TRIAGE-g (correctness stop + success abstain),0.8804557369305538,0.05
+20,ablation: consistency stop + correctness abstain,0.9664899920805906,-1.0
+20,Conformal-Thinking-like (dual threshold),0.9988908492797752,0.35
+21,full budget,inf,-1.0
+21,static budget,0.9375,-1.0
+21,confidence (DEER-like),0.9908119237647258,-1.0
+21,answer stability (Dynasor-like),10.0,-1.0
+21,correctness probe (LYNX-like),0.9086072628314679,-1.0
+21,consistency probe (ThoughtCal-like),0.9654346245985764,-1.0
+21,regret probe,0.9997414167110736,-1.0
+21,gain forecaster (Re-FORC-like),0.002058710043246929,-1.0
+21,TRIAGE (consistency stop + success abstain),0.9654346245985764,0.05
+21,TRIAGE-g (correctness stop + success abstain),0.940752753844628,0.05
+21,ablation: consistency stop + correctness abstain,0.9654346245985764,-1.0
+21,Conformal-Thinking-like (dual threshold),0.9908119237647258,-1.0
+22,full budget,inf,-1.0
+22,static budget,0.9375,-1.0
+22,confidence (DEER-like),0.9966105060436548,-1.0
+22,answer stability (Dynasor-like),8.0,-1.0
+22,correctness probe (LYNX-like),0.7486604452133179,-1.0
+22,consistency probe (ThoughtCal-like),0.8898957967758179,-1.0
+22,regret probe,0.9999201893806458,-1.0
+22,gain forecaster (Re-FORC-like),-0.0001039355993270874,-1.0
+22,TRIAGE (consistency stop + success abstain),0.8898957967758179,0.1
+22,TRIAGE-g (correctness stop + success abstain),0.8630982637405396,0.1
+22,ablation: consistency stop + correctness abstain,0.8898957967758179,-1.0
+22,Conformal-Thinking-like (dual threshold),0.9983314256927307,-1.0
+23,full budget,inf,-1.0
+23,static budget,0.9375,-1.0
+23,confidence (DEER-like),0.9979472591137936,-1.0
+23,answer stability (Dynasor-like),8.0,-1.0
+23,correctness probe (LYNX-like),0.8983100683261183,-1.0
+23,consistency probe (ThoughtCal-like),0.9066675183100579,-1.0
+23,regret probe,0.9997964807045765,-1.0
+23,gain forecaster (Re-FORC-like),-2.3036647794819722e-06,-1.0
+23,TRIAGE (consistency stop + success abstain),0.9501397059513972,-1.0
+23,TRIAGE-g (correctness stop + success abstain),0.8983100683261183,-1.0
+23,ablation: consistency stop + correctness abstain,0.9501397059513972,-1.0
+23,Conformal-Thinking-like (dual threshold),0.9979472591137936,-1.0
+24,full budget,inf,-1.0
+24,static budget,0.9375,-1.0
+24,confidence (DEER-like),0.9904719442400306,-1.0
+24,answer stability (Dynasor-like),10.0,-1.0
+24,correctness probe (LYNX-like),0.7760699207966144,-1.0
+24,consistency probe (ThoughtCal-like),0.9479945714657123,-1.0
+24,regret probe,0.9994412385500394,-1.0
+24,gain forecaster (Re-FORC-like),-2.915607351147045e-05,-1.0
+24,TRIAGE (consistency stop + success abstain),0.9059281349182129,0.05
+24,TRIAGE-g (correctness stop + success abstain),0.8325376602319571,0.05
+24,ablation: consistency stop + correctness abstain,0.9629082725598261,-1.0
+24,Conformal-Thinking-like (dual threshold),0.9904719442400306,-1.0
+25,full budget,inf,-1.0
+25,static budget,inf,-1.0
+25,confidence (DEER-like),0.9975747424536828,-1.0
+25,answer stability (Dynasor-like),7.0,-1.0
+25,correctness probe (LYNX-like),0.7791627003596379,-1.0
+25,consistency probe (ThoughtCal-like),0.9163902600606283,-1.0
+25,regret probe,0.9999924516066526,-1.0
+25,gain forecaster (Re-FORC-like),-1.1696375179618068e-06,-1.0
+25,TRIAGE (consistency stop + success abstain),0.8598723870057327,0.05
+25,TRIAGE-g (correctness stop + success abstain),0.8351853260627158,0.05
+25,ablation: consistency stop + correctness abstain,0.9332580795654883,-1.0
+25,Conformal-Thinking-like (dual threshold),0.9975747424536828,-1.0
+26,full budget,inf,-1.0
+26,static budget,0.9375,-1.0
+26,confidence (DEER-like),0.9987881705833067,-1.0
+26,answer stability (Dynasor-like),8.0,-1.0
+26,correctness probe (LYNX-like),0.7979766161013873,-1.0
+26,consistency probe (ThoughtCal-like),0.9352838121927701,-1.0
+26,regret probe,0.999952148168515,-1.0
+26,gain forecaster (Re-FORC-like),-5.047477745206273e-05,-1.0
+26,TRIAGE (consistency stop + success abstain),0.9540961002692199,-1.0
+26,TRIAGE-g (correctness stop + success abstain),0.7979766161013873,-1.0
+26,ablation: consistency stop + correctness abstain,0.9540961002692199,-1.0
+26,Conformal-Thinking-like (dual threshold),0.9987881705833067,-1.0
+27,full budget,inf,-1.0
+27,static budget,0.9375,-1.0
+27,confidence (DEER-like),0.998012153644201,-1.0
+27,answer stability (Dynasor-like),9.0,-1.0
+27,correctness probe (LYNX-like),0.9203572089855487,-1.0
+27,consistency probe (ThoughtCal-like),0.9185648056176993,-1.0
+27,regret probe,0.99973125793995,-1.0
+27,gain forecaster (Re-FORC-like),-6.900970709886269e-06,-1.0
+27,TRIAGE (consistency stop + success abstain),0.9185648056176993,0.2
+27,TRIAGE-g (correctness stop + success abstain),0.9203572089855487,0.2
+27,ablation: consistency stop + correctness abstain,0.9412983090449603,-1.0
+27,Conformal-Thinking-like (dual threshold),0.9989560743959455,-1.0
+28,full budget,inf,-1.0
+28,static budget,0.9375,-1.0
+28,confidence (DEER-like),0.9924078859378223,-1.0
+28,answer stability (Dynasor-like),10.0,-1.0
+28,correctness probe (LYNX-like),0.6960797248742514,-1.0
+28,consistency probe (ThoughtCal-like),0.9688101120484182,-1.0
+28,regret probe,0.9996774181341513,-1.0
+28,gain forecaster (Re-FORC-like),4.491582811356343e-05,-1.0
+28,TRIAGE (consistency stop + success abstain),0.9688101120484182,0.05
+28,TRIAGE-g (correctness stop + success abstain),0.6960797248742514,0.05
+28,ablation: consistency stop + correctness abstain,0.9688101120484182,-1.0
+28,Conformal-Thinking-like (dual threshold),0.9966060408797437,-1.0
+29,full budget,inf,-1.0
+29,static budget,0.9375,-1.0
+29,confidence (DEER-like),0.9983381881697342,-1.0
+29,answer stability (Dynasor-like),8.0,-1.0
+29,correctness probe (LYNX-like),0.7222206821808446,-1.0
+29,consistency probe (ThoughtCal-like),0.9537178293252603,-1.0
+29,regret probe,0.9998565942813189,-1.0
+29,gain forecaster (Re-FORC-like),-9.430787460400953e-05,-1.0
+29,TRIAGE (consistency stop + success abstain),0.9537178293252603,0.05
+29,TRIAGE-g (correctness stop + success abstain),0.8175039505347227,0.05
+29,ablation: consistency stop + correctness abstain,0.9537178293252603,-1.0
+29,Conformal-Thinking-like (dual threshold),0.9991664687520113,-1.0
+30,full budget,inf,-1.0
+30,static budget,0.9375,-1.0
+30,confidence (DEER-like),0.9985714175087725,-1.0
+30,answer stability (Dynasor-like),9.0,-1.0
+30,correctness probe (LYNX-like),0.7499129695770066,-1.0
+30,consistency probe (ThoughtCal-like),0.9128578106562296,-1.0
+30,regret probe,0.9999772722904499,-1.0
+30,gain forecaster (Re-FORC-like),3.478640652387039e-05,-1.0
+30,TRIAGE (consistency stop + success abstain),0.9128578106562296,0.05
+30,TRIAGE-g (correctness stop + success abstain),0.8996422015703641,0.05
+30,ablation: consistency stop + correctness abstain,0.9128578106562296,-1.0
+30,Conformal-Thinking-like (dual threshold),0.9985714175087725,-1.0
+31,full budget,inf,-1.0
+31,static budget,0.9375,-1.0
+31,confidence (DEER-like),0.9921851563183449,-1.0
+31,answer stability (Dynasor-like),8.0,-1.0
+31,correctness probe (LYNX-like),0.6841624975204461,-1.0
+31,consistency probe (ThoughtCal-like),0.9137170314788817,-1.0
+31,regret probe,0.999864419301351,-1.0
+31,gain forecaster (Re-FORC-like),-0.00029128078798142576,-1.0
+31,TRIAGE (consistency stop + success abstain),0.9137170314788817,-1.0
+31,TRIAGE-g (correctness stop + success abstain),0.6841624975204461,-1.0
+31,ablation: consistency stop + correctness abstain,0.9137170314788817,-1.0
+31,Conformal-Thinking-like (dual threshold),0.9963446344737856,0.5
+32,full budget,inf,-1.0
+32,static budget,0.9375,-1.0
+32,confidence (DEER-like),0.9964590146485109,-1.0
+32,answer stability (Dynasor-like),8.0,-1.0
+32,correctness probe (LYNX-like),0.7558174301416444,-1.0
+32,consistency probe (ThoughtCal-like),0.8810240228970845,-1.0
+32,regret probe,0.999708735025846,-1.0
+32,gain forecaster (Re-FORC-like),0.0002433835313870355,-1.0
+32,TRIAGE (consistency stop + success abstain),0.8810240228970845,0.05
+32,TRIAGE-g (correctness stop + success abstain),0.9018367345516498,0.05
+32,ablation: consistency stop + correctness abstain,0.8810240228970845,-1.0
+32,Conformal-Thinking-like (dual threshold),0.9992504546863928,-1.0
+33,full budget,inf,-1.0
+33,static budget,inf,-1.0
+33,confidence (DEER-like),0.9931343411497957,-1.0
+33,answer stability (Dynasor-like),9.0,-1.0
+33,correctness probe (LYNX-like),0.7708043547777029,-1.0
+33,consistency probe (ThoughtCal-like),0.9233504136403401,-1.0
+33,regret probe,0.9998004757441007,-1.0
+33,gain forecaster (Re-FORC-like),-3.776889197746262e-05,-1.0
+33,TRIAGE (consistency stop + success abstain),0.9641653727262448,0.05
+33,TRIAGE-g (correctness stop + success abstain),0.7708043547777029,0.05
+33,ablation: consistency stop + correctness abstain,0.9485465288162231,-1.0
+33,Conformal-Thinking-like (dual threshold),0.9931343411497957,-1.0
+34,full budget,inf,-1.0
+34,static budget,inf,-1.0
+34,confidence (DEER-like),0.9972312373743921,-1.0
+34,answer stability (Dynasor-like),8.0,-1.0
+34,correctness probe (LYNX-like),0.8287597665419945,-1.0
+34,consistency probe (ThoughtCal-like),0.9290984639754662,-1.0
+34,regret probe,0.9999432823596857,-1.0
+34,gain forecaster (Re-FORC-like),-7.202774843160746e-06,-1.0
+34,TRIAGE (consistency stop + success abstain),0.9290984639754662,0.1
+34,TRIAGE-g (correctness stop + success abstain),0.8287597665419945,0.1
+34,ablation: consistency stop + correctness abstain,0.9493535497249701,-1.0
+34,Conformal-Thinking-like (dual threshold),0.9972312373743921,-1.0
+35,full budget,inf,-1.0
+35,static budget,0.9375,-1.0
+35,confidence (DEER-like),0.9956828645185618,-1.0
+35,answer stability (Dynasor-like),8.0,-1.0
+35,correctness probe (LYNX-like),0.6752960957013642,-1.0
+35,consistency probe (ThoughtCal-like),0.8890229860941569,-1.0
+35,regret probe,0.9998235182884412,-1.0
+35,gain forecaster (Re-FORC-like),-0.00014222034317357666,-1.0
+35,TRIAGE (consistency stop + success abstain),0.9097927411397299,-1.0
+35,TRIAGE-g (correctness stop + success abstain),0.6752960957013642,-1.0
+35,ablation: consistency stop + correctness abstain,0.9097927411397299,-1.0
+35,Conformal-Thinking-like (dual threshold),0.9956828645185618,-1.0
+36,full budget,inf,-1.0
+36,static budget,0.9375,-1.0
+36,confidence (DEER-like),0.9986875050765365,-1.0
+36,answer stability (Dynasor-like),9.0,-1.0
+36,correctness probe (LYNX-like),0.7954983481994042,-1.0
+36,consistency probe (ThoughtCal-like),0.9557658984110906,-1.0
+36,regret probe,0.999951361081539,-1.0
+36,gain forecaster (Re-FORC-like),0.001042260000338921,-1.0
+36,TRIAGE (consistency stop + success abstain),0.9432863363852868,0.2
+36,TRIAGE-g (correctness stop + success abstain),0.7954983481994042,0.2
+36,ablation: consistency stop + correctness abstain,0.9557658984110906,-1.0
+36,Conformal-Thinking-like (dual threshold),0.9992905657019103,0.35
+37,full budget,inf,-1.0
+37,static budget,0.9375,-1.0
+37,confidence (DEER-like),0.9933363138981834,-1.0
+37,answer stability (Dynasor-like),8.0,-1.0
+37,correctness probe (LYNX-like),0.7552261123290428,-1.0
+37,consistency probe (ThoughtCal-like),0.9280592157290531,-1.0
+37,regret probe,0.9997305915905879,-1.0
+37,gain forecaster (Re-FORC-like),9.696410359957995e-05,-1.0
+37,TRIAGE (consistency stop + success abstain),0.9280592157290531,0.05
+37,TRIAGE-g (correctness stop + success abstain),0.8641459605632683,0.05
+37,ablation: consistency stop + correctness abstain,0.9466287203324146,-1.0
+37,Conformal-Thinking-like (dual threshold),0.997826029608121,0.35
+38,full budget,inf,-1.0
+38,static budget,0.9375,-1.0
+38,confidence (DEER-like),0.9848912399470734,-1.0
+38,answer stability (Dynasor-like),7.0,-1.0
+38,correctness probe (LYNX-like),0.8417156338691711,-1.0
+38,consistency probe (ThoughtCal-like),0.8518235087394714,-1.0
+38,regret probe,0.9999585747718811,-1.0
+38,gain forecaster (Re-FORC-like),0.00012142863124607764,-1.0
+38,TRIAGE (consistency stop + success abstain),0.8109018206596372,0.05
+38,TRIAGE-g (correctness stop + success abstain),0.9076644778251648,0.05
+38,ablation: consistency stop + correctness abstain,0.8831895589828491,-1.0
+38,Conformal-Thinking-like (dual threshold),0.9848912399470734,0.35
+39,full budget,inf,-1.0
+39,static budget,0.9375,-1.0
+39,confidence (DEER-like),0.9972808455891639,-1.0
+39,answer stability (Dynasor-like),8.0,-1.0
+39,correctness probe (LYNX-like),0.7642269134521478,-1.0
+39,consistency probe (ThoughtCal-like),0.8982234001159668,-1.0
+39,regret probe,0.999910851319631,-1.0
+39,gain forecaster (Re-FORC-like),-0.00016367595041325947,-1.0
+39,TRIAGE (consistency stop + success abstain),0.8982234001159668,0.05
+39,TRIAGE-g (correctness stop + success abstain),0.884993851184845,0.05
+39,ablation: consistency stop + correctness abstain,0.9255609711011251,-1.0
+39,Conformal-Thinking-like (dual threshold),0.9987405904295299,-1.0
+40,full budget,inf,-1.0
+40,static budget,0.9375,-1.0
+40,confidence (DEER-like),0.9987241159179641,-1.0
+40,answer stability (Dynasor-like),8.0,-1.0
+40,correctness probe (LYNX-like),0.735171313469226,-1.0
+40,consistency probe (ThoughtCal-like),0.9296014446478624,-1.0
+40,regret probe,0.9998284486623911,-1.0
+40,gain forecaster (Re-FORC-like),-0.00015495541111494484,-1.0
+40,TRIAGE (consistency stop + success abstain),0.9576987012838707,0.05
+40,TRIAGE-g (correctness stop + success abstain),0.8139395683239666,0.05
+40,ablation: consistency stop + correctness abstain,0.9453707520778363,-1.0
+40,Conformal-Thinking-like (dual threshold),0.9987241159179641,-1.0
+41,full budget,inf,-1.0
+41,static budget,0.9375,-1.0
+41,confidence (DEER-like),0.9885304768025636,-1.0
+41,answer stability (Dynasor-like),9.0,-1.0
+41,correctness probe (LYNX-like),0.652187841060834,-1.0
+41,consistency probe (ThoughtCal-like),0.9206544206692622,-1.0
+41,regret probe,0.9994425085874704,-1.0
+41,gain forecaster (Re-FORC-like),-2.0165043632658187e-05,-1.0
+41,TRIAGE (consistency stop + success abstain),0.9021152059237162,0.1
+41,TRIAGE-g (correctness stop + success abstain),0.7192894632999709,0.1
+41,ablation: consistency stop + correctness abstain,0.9206544206692622,-1.0
+41,Conformal-Thinking-like (dual threshold),0.9947942501009419,-1.0
+42,full budget,inf,-1.0
+42,static budget,0.9375,-1.0
+42,confidence (DEER-like),0.9977782926989213,-1.0
+42,answer stability (Dynasor-like),9.0,-1.0
+42,correctness probe (LYNX-like),0.8592374003850497,-1.0
+42,consistency probe (ThoughtCal-like),0.9477871381319486,-1.0
+42,regret probe,0.9999444301311786,-1.0
+42,gain forecaster (Re-FORC-like),0.00023557814076924884,-1.0
+42,TRIAGE (consistency stop + success abstain),0.9595226186972398,0.05
+42,TRIAGE-g (correctness stop + success abstain),0.8592374003850497,0.05
+42,ablation: consistency stop + correctness abstain,0.9595226186972398,-1.0
+42,Conformal-Thinking-like (dual threshold),0.9989465079140712,0.35
+43,full budget,inf,-1.0
+43,static budget,0.9375,-1.0
+43,confidence (DEER-like),0.9974042144123024,-1.0
+43,answer stability (Dynasor-like),9.0,-1.0
+43,correctness probe (LYNX-like),0.8212858010561038,-1.0
+43,consistency probe (ThoughtCal-like),0.9238356076754056,-1.0
+43,regret probe,0.9999350492770855,-1.0
+43,gain forecaster (Re-FORC-like),-5.318602220191126e-05,-1.0
+43,TRIAGE (consistency stop + success abstain),0.8117260199326736,0.1
+43,TRIAGE-g (correctness stop + success abstain),0.8908159824518054,0.1
+43,ablation: consistency stop + correctness abstain,0.9238356076754056,-1.0
+43,Conformal-Thinking-like (dual threshold),0.9974042144123024,-1.0
+44,full budget,inf,-1.0
+44,static budget,0.9375,-1.0
+44,confidence (DEER-like),0.997235351023691,-1.0
+44,answer stability (Dynasor-like),8.0,-1.0
+44,correctness probe (LYNX-like),0.8502326302039318,-1.0
+44,consistency probe (ThoughtCal-like),0.8786614139874777,-1.0
+44,regret probe,0.9997458626062442,-1.0
+44,gain forecaster (Re-FORC-like),-2.2587133944631644e-05,-1.0
+44,TRIAGE (consistency stop + success abstain),0.7985401841310354,0.1
+44,TRIAGE-g (correctness stop + success abstain),0.9251203903785118,0.1
+44,ablation: consistency stop + correctness abstain,0.907568463912377,-1.0
+44,Conformal-Thinking-like (dual threshold),0.997235351023691,-1.0
+45,full budget,inf,-1.0
+45,static budget,0.875,-1.0
+45,confidence (DEER-like),0.9969578631541045,-1.0
+45,answer stability (Dynasor-like),9.0,-1.0
+45,correctness probe (LYNX-like),0.6696528792381281,-1.0
+45,consistency probe (ThoughtCal-like),0.9377020001411438,-1.0
+45,regret probe,0.9999950528144836,-1.0
+45,gain forecaster (Re-FORC-like),-3.8247701013460755e-05,-1.0
+45,TRIAGE (consistency stop + success abstain),0.9551628629366556,-1.0
+45,TRIAGE-g (correctness stop + success abstain),0.6696528792381281,-1.0
+45,ablation: consistency stop + correctness abstain,0.9551628629366556,-1.0
+45,Conformal-Thinking-like (dual threshold),0.9969578631541045,-1.0
+46,full budget,inf,-1.0
+46,static budget,inf,-1.0
+46,confidence (DEER-like),0.9974248309043248,-1.0
+46,answer stability (Dynasor-like),9.0,-1.0
+46,correctness probe (LYNX-like),0.9592055815916793,-1.0
+46,consistency probe (ThoughtCal-like),0.9385268825751085,-1.0
+46,regret probe,0.9994207345522367,-1.0
+46,gain forecaster (Re-FORC-like),3.3298664045734204e-05,-1.0
+46,TRIAGE (consistency stop + success abstain),0.9566070299882155,0.2
+46,TRIAGE-g (correctness stop + success abstain),0.9592055815916793,0.2
+46,ablation: consistency stop + correctness abstain,0.9566070299882155,-1.0
+46,Conformal-Thinking-like (dual threshold),0.9974248309043248,-1.0
+47,full budget,inf,-1.0
+47,static budget,0.9375,-1.0
+47,confidence (DEER-like),0.9987364433816357,-1.0
+47,answer stability (Dynasor-like),9.0,-1.0
+47,correctness probe (LYNX-like),0.8280765475370943,-1.0
+47,consistency probe (ThoughtCal-like),0.9885815290304331,-1.0
+47,regret probe,0.9999173344709934,-1.0
+47,gain forecaster (Re-FORC-like),0.00022592743148262964,-1.0
+47,TRIAGE (consistency stop + success abstain),0.9920347394087375,0.05
+47,TRIAGE-g (correctness stop + success abstain),0.874381212087778,0.05
+47,ablation: consistency stop + correctness abstain,0.9885815290304331,-1.0
+47,Conformal-Thinking-like (dual threshold),0.9987364433816357,-1.0
+48,full budget,inf,-1.0
+48,static budget,0.9375,-1.0
+48,confidence (DEER-like),0.9987943182210014,-1.0
+48,answer stability (Dynasor-like),9.0,-1.0
+48,correctness probe (LYNX-like),0.7826723792614081,-1.0
+48,consistency probe (ThoughtCal-like),0.9312201738357544,-1.0
+48,regret probe,0.9999889716123923,-1.0
+48,gain forecaster (Re-FORC-like),0.0010759904980659396,-1.0
+48,TRIAGE (consistency stop + success abstain),0.8914427359898885,0.05
+48,TRIAGE-g (correctness stop + success abstain),0.7826723792614081,0.05
+48,ablation: consistency stop + correctness abstain,0.9312201738357544,-1.0
+48,Conformal-Thinking-like (dual threshold),0.9987943182210014,-1.0
+49,full budget,inf,-1.0
+49,static budget,0.9375,-1.0
+49,confidence (DEER-like),0.9906173518946164,-1.0
+49,answer stability (Dynasor-like),8.0,-1.0
+49,correctness probe (LYNX-like),0.4550778751189895,-1.0
+49,consistency probe (ThoughtCal-like),0.9084502229323754,-1.0
+49,regret probe,0.9998853527582608,-1.0
+49,gain forecaster (Re-FORC-like),-0.0001484306110516908,-1.0
+49,TRIAGE (consistency stop + success abstain),0.8359415531158447,0.05
+49,TRIAGE-g (correctness stop + success abstain),0.5618750407145566,0.05
+49,ablation: consistency stop + correctness abstain,0.9084502229323754,-1.0
+49,Conformal-Thinking-like (dual threshold),0.995672722666174,-1.0
+50,full budget,inf,-1.0
+50,static budget,0.9375,-1.0
+50,confidence (DEER-like),0.9985897845143115,-1.0
+50,answer stability (Dynasor-like),7.256410256410163,-1.0
+50,correctness probe (LYNX-like),0.8139113707420154,-1.0
+50,consistency probe (ThoughtCal-like),0.9639072968409611,-1.0
+50,regret probe,0.9998190540533799,-1.0
+50,gain forecaster (Re-FORC-like),-5.746367008750627e-05,-1.0
+50,TRIAGE (consistency stop + success abstain),0.9639072968409611,0.05
+50,TRIAGE-g (correctness stop + success abstain),0.8586388765237268,0.05
+50,ablation: consistency stop + correctness abstain,0.9639072968409611,-1.0
+50,Conformal-Thinking-like (dual threshold),0.9985897845143115,0.35
+51,full budget,inf,-1.0
+51,static budget,inf,-1.0
+51,confidence (DEER-like),0.9987379815708165,-1.0
+51,answer stability (Dynasor-like),8.0,-1.0
+51,correctness probe (LYNX-like),0.8405755987534156,-1.0
+51,consistency probe (ThoughtCal-like),0.958234809912168,-1.0
+51,regret probe,0.9999911601726825,-1.0
+51,gain forecaster (Re-FORC-like),0.0011959436994332488,-1.0
+51,TRIAGE (consistency stop + success abstain),0.958234809912168,0.1
+51,TRIAGE-g (correctness stop + success abstain),0.8802591883219205,0.1
+51,ablation: consistency stop + correctness abstain,0.958234809912168,-1.0
+51,Conformal-Thinking-like (dual threshold),0.9992979289363091,-1.0
+52,full budget,inf,-1.0
+52,static budget,0.9375,-1.0
+52,confidence (DEER-like),0.9984319934703201,-1.0
+52,answer stability (Dynasor-like),7.205128205127949,-1.0
+52,correctness probe (LYNX-like),0.9251649792377765,-1.0
+52,consistency probe (ThoughtCal-like),0.9373068534410917,-1.0
+52,regret probe,0.9999290383779086,-1.0
+52,gain forecaster (Re-FORC-like),-9.755446136785962e-06,-1.0
+52,TRIAGE (consistency stop + success abstain),0.9716444458716955,-1.0
+52,TRIAGE-g (correctness stop + success abstain),0.9488406425867325,-1.0
+52,ablation: consistency stop + correctness abstain,0.9716444458716955,-1.0
+52,Conformal-Thinking-like (dual threshold),0.9991692778092546,-1.0
+53,full budget,inf,-1.0
+53,static budget,0.9375,-1.0
+53,confidence (DEER-like),0.9859046017746868,-1.0
+53,answer stability (Dynasor-like),8.0,-1.0
+53,correctness probe (LYNX-like),0.7507941600603931,-1.0
+53,consistency probe (ThoughtCal-like),0.8682705561319985,-1.0
+53,regret probe,0.9997015641285822,-1.0
+53,gain forecaster (Re-FORC-like),-8.720211530416232e-07,-1.0
+53,TRIAGE (consistency stop + success abstain),0.9022888816319978,0.05
+53,TRIAGE-g (correctness stop + success abstain),0.7507941600603931,0.05
+53,ablation: consistency stop + correctness abstain,0.9022888816319978,-1.0
+53,Conformal-Thinking-like (dual threshold),0.9967220078553201,0.35
+54,full budget,inf,-1.0
+54,static budget,0.9375,-1.0
+54,confidence (DEER-like),0.994931320068751,-1.0
+54,answer stability (Dynasor-like),8.0,-1.0
+54,correctness probe (LYNX-like),0.5906143738673284,-1.0
+54,consistency probe (ThoughtCal-like),0.8642919262250264,-1.0
+54,regret probe,0.9998010060726068,-1.0
+54,gain forecaster (Re-FORC-like),7.947649133618769e-05,-1.0
+54,TRIAGE (consistency stop + success abstain),0.8304796891334728,0.1
+54,TRIAGE-g (correctness stop + success abstain),0.768525433846009,0.1
+54,ablation: consistency stop + correctness abstain,0.8642919262250264,-1.0
+54,Conformal-Thinking-like (dual threshold),0.9977803684155502,-1.0
+55,full budget,inf,-1.0
+55,static budget,0.9375,-1.0
+55,confidence (DEER-like),0.985938002965384,-1.0
+55,answer stability (Dynasor-like),8.0,-1.0
+55,correctness probe (LYNX-like),0.4425355746195865,-1.0
+55,consistency probe (ThoughtCal-like),0.8655571112265954,-1.0
+55,regret probe,0.9996616488847977,-1.0
+55,gain forecaster (Re-FORC-like),-7.747809971848494e-06,-1.0
+55,TRIAGE (consistency stop + success abstain),0.7963008880615234,0.05
+55,TRIAGE-g (correctness stop + success abstain),0.5976742276778589,0.05
+55,ablation: consistency stop + correctness abstain,0.8655571112265954,-1.0
+55,Conformal-Thinking-like (dual threshold),0.985938002965384,-1.0
+56,full budget,inf,-1.0
+56,static budget,0.9375,-1.0
+56,confidence (DEER-like),0.9965905408517688,-1.0
+56,answer stability (Dynasor-like),8.0,-1.0
+56,correctness probe (LYNX-like),0.720898926258087,-1.0
+56,consistency probe (ThoughtCal-like),0.8845468759536742,-1.0
+56,regret probe,0.9999667910429147,-1.0
+56,gain forecaster (Re-FORC-like),-6.639583033318577e-05,-1.0
+56,TRIAGE (consistency stop + success abstain),0.8845468759536742,0.05
+56,TRIAGE-g (correctness stop + success abstain),0.7878704147461133,0.05
+56,ablation: consistency stop + correctness abstain,0.9572608746015109,-1.0
+56,Conformal-Thinking-like (dual threshold),0.9965905408517688,-1.0
+57,full budget,inf,-1.0
+57,static budget,0.9375,-1.0
+57,confidence (DEER-like),0.994541444366695,-1.0
+57,answer stability (Dynasor-like),9.0,-1.0
+57,correctness probe (LYNX-like),0.5115868449211121,-1.0
+57,consistency probe (ThoughtCal-like),0.9152269959449768,-1.0
+57,regret probe,0.999961256980896,-1.0
+57,gain forecaster (Re-FORC-like),-5.6780874729156494e-05,-1.0
+57,TRIAGE (consistency stop + success abstain),0.8849099278450009,0.2
+57,TRIAGE-g (correctness stop + success abstain),0.597958505153656,0.2
+57,ablation: consistency stop + correctness abstain,0.9152269959449768,-1.0
+57,Conformal-Thinking-like (dual threshold),0.994541444366695,0.35
+58,full budget,inf,-1.0
+58,static budget,0.9375,-1.0
+58,confidence (DEER-like),0.9992620390690469,-1.0
+58,answer stability (Dynasor-like),7.0,-1.0
+58,correctness probe (LYNX-like),0.7632865493114178,-1.0
+58,consistency probe (ThoughtCal-like),0.8978645404179891,-1.0
+58,regret probe,0.9999645856710581,-1.0
+58,gain forecaster (Re-FORC-like),0.00036016287720905374,-1.0
+58,TRIAGE (consistency stop + success abstain),0.8978645404179891,-1.0
+58,TRIAGE-g (correctness stop + success abstain),0.7632865493114178,-1.0
+58,ablation: consistency stop + correctness abstain,0.8978645404179891,-1.0
+58,Conformal-Thinking-like (dual threshold),0.9992620390690469,-1.0
+59,full budget,inf,-1.0
+59,static budget,0.9375,-1.0
+59,confidence (DEER-like),0.9925973129160272,-1.0
+59,answer stability (Dynasor-like),8.0,-1.0
+59,correctness probe (LYNX-like),0.8169626394907633,-1.0
+59,consistency probe (ThoughtCal-like),0.9295740723609924,-1.0
+59,regret probe,0.9998959898948669,-1.0
+59,gain forecaster (Re-FORC-like),5.102654298146546e-05,-1.0
+59,TRIAGE (consistency stop + success abstain),0.9295740723609924,0.05
+59,TRIAGE-g (correctness stop + success abstain),0.8658410310745239,0.05
+59,ablation: consistency stop + correctness abstain,0.9295740723609924,-1.0
+59,Conformal-Thinking-like (dual threshold),0.9925973129160272,0.35

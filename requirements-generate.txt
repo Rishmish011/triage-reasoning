@@ -1,0 +1,5 @@
+# For scripts/generate_traces.py and scripts/build_datasets.py only; the versions that made the shipped traces.
+# CPU-only torch: pip install -r requirements-generate.txt --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+torch==2.16.0
+transformers==5.27.1
+huggingface_hub==2.8.0
